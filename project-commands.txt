@@ -1,0 +1,1000 @@
+  112  chage -M 120 ram1
+  113  chage -l ram1
+  114  chage -m 5 ram1
+  115  chage -l ram1
+  116  chage -E 12Dec2026 ram1
+  117  chage -l ram1
+  118  chage -I 9 ram1
+  119  chage -l ram1
+  120  chage -W 15 ram1
+  121  chage -l ram1
+  122  passwd -S ram1
+  123  chage -l ram1
+  124  chage -aG 1007 ram1
+  125  chage -aG 1007 john
+  126  useradd john
+  127  chage -aG 1007 john
+  128  chage -l ram1
+  129  clear
+  130  cat /etc/security/pwquality.conf
+  131  cat /etc/security/pwquality.cong
+  132  cat /etc/security/pw
+  133  adduser guru
+  134  pwd
+  135  ls
+  136  useradd guru
+  137  useradd suman
+  138  id suman
+  139  addgroup roman
+  140  groupadd roman
+  141  id ram
+  142  adduser ram
+  143  usermod -g roman ram 
+  144  usermod -g roman suman
+  145  id suman
+  146  groupadd india
+  147  usermod -aG indian ram
+  148  usermod -aG india ram
+  149  usermod -aG india sam
+  150  usermod -aG india suman
+  151  id suman
+  152  gpasswd -d suman roman
+  153  gpasswd -d suman india
+  154  groupdel roman
+  155  groupdel india
+  156  passwd -s suman 
+  157  passwd -S suman 
+  158  cat /etc/group |grep india
+  159  passwd -S suman
+  160  passwd -l suman
+  161  passwd -u suman
+  162  chage -l suman
+  163  chage -M 190 suman
+  164  chage -l suman
+  165  chage -m 5 suman
+  166  chage -l suman
+  167  chage -E 12dec2026 suman
+  168  chage -l suman
+  169  chage -I 7 suman
+  170  chage -l suman
+  171  chage -W 10 suman
+  172  chage -l suman
+  173  whoami
+  174  who
+  175  id
+  176  groups
+  177  finger username
+  178  passwd suman
+  179  userdel suman
+  180  userdel -r suman
+  181  usermod -d/home/suman
+  182  groupadd dev
+  183  addgroup dev
+  184  groupadd dev
+  185  group -n developer dev
+  186  group -n dev developers
+  187  groups suman
+  188  groups ram
+  189  groups john
+  190  /etc/passwd
+  191  cat /etc/passwd
+  192  cat /etc/groups
+  193  cat /etc/group
+  194  visudo
+  195  cat/etc/security/pwquality.conf
+  196  cat /etc/security/pwquality.conf
+  197  init 0
+  198  ll/
+  199  ll /
+  200  ls
+  201  cd practice1
+  202  adduser raju
+  203  ls-l
+  204  ls -l
+  205  chmod u+w day3
+  206  ls -l
+  207  chmod g+w day3
+  208  ls -l
+  209  chmod g-w day3
+  210  ls -l
+  211  chmod u+x day3
+  212  ls -l
+  213  chmod g-w day3
+  214  ls -l
+  215  chmod g+w day3
+  216  ls -l
+  217  chmod 0+rw day3
+  218  chmod o+rw day3
+  219  ls -l
+  220  chmod o-w day3
+  221  ls -l
+  222  chmod g-w day3
+  223  ls -l
+  224  chmod u-x day3
+  225  ls -l
+  226  chmod ug+rw day3
+  227  ls -l
+  228  chmod ug-rw day3
+  229  ls -l
+  230  chmos u+rw day3
+  231  chmod u+rw day3
+  232  ls -l
+  233  chmod g+r day3
+  234  ls -l
+  235  chmod g+w guru
+  236  ls -l
+  237  chmod g-w guru
+  238  ls -l
+  239  chmod 644 day3
+  240  ls -l
+  241  chmod 664 day3
+  242  ls -l
+  243  chmod 644 day3
+  244  ls -l
+  245  chmod 755 day3
+  246  ls -l
+  247  chmod 644 day3
+  248  ls -l
+  249  ls -ld 
+  250  ls -l day3
+  251  chown user day3
+  252  chown raju day3
+  253  ls -l day3
+  254  chown user:group day3
+  255  chown raju:india day3
+  256  ls -l day3
+  257  chown :america day3
+  258  groupadd america
+  259  chown :america day3
+  260  ls -l
+  261  chowm :india ady1
+  262  chown :india ady1
+  263  ls -l
+  264  chown guru guru/
+  265  ls -ld guru
+  266  chown -R raju personal
+  267  ls -ld personal
+  268  chown gnanesh:gnanesh personal
+  269  ls -d
+  270  ls -ld
+  271  chgrp group file
+  272  chgrp group day3 ady1
+  273  chgrp india day3
+  274  ls -l
+  275  chgrp america day3 ady1
+  276  ls -l
+  277  chgrp india day3
+  278  ls -l
+  279  cat /etc/group
+  280  chgrp roman day3
+  281  ls -l
+  282  chgrp roman guru/
+  283  ls -ld
+  284  ls -l
+  285  ls -ld roman/
+  286  ls -ld guru/
+  287  chgrp -R gnanesh guru
+  288  ls -ld guru/
+  289  ls -l
+  290  chmod +t day3
+  291  ls -l
+  292  rm day3
+  293  exit
+  294  chmod raju day1
+  295  chown raju day1
+  296  ls -l
+  297  chmod +t day1
+  298  ls -l
+  299  chmod -t day3
+  300  chmod -t day1
+  301  ls -l
+  302  chmod +t guru/
+  303  ls -l
+  304  exit
+  305  su gnanesh
+  306  exit
+  307  rm file1
+  308  cd guru 
+  309  ls -l
+  310  cd practice1
+  311  cd-
+  312  cd -
+  313  su
+  314  su ganenesh
+  315  su gnanesh
+  316  exit
+  317  ls -l
+  318  chmod -t guru/
+  319  ls -l
+  320  cd guru
+  321  touch file1 file2 file3
+  322  ls -l
+  323  cd ...
+  324  cd..
+  325  cd ''
+  326  cd ..
+  327  ls -l
+  328  chmod +t guru
+  329  ls -l
+  330  ls -l guru
+  331  rm file1 
+  332  sudo -i
+  333  ls
+  334  ls -l
+  335  rdir guru
+  336  rmdir guru
+  337  umask 1644
+  338  touch file1
+  339  ls -l
+  340  touch file2
+  341  ls -l
+  342  umask 2777 
+  343  touch file3
+  344  ls -l
+  345  rm file3
+  346  rm file1
+  347  ls -l
+  348  rm file2 
+  349  ls -l
+  350  umask 4111 
+  351  touch day2
+  352  ls -l
+  353  chmod go-w day2
+  354  ls -l
+  355  chmod 4755 day2
+  356  ls -l
+  357  chmod o-x day2
+  358  ls -l
+  359  chmod u-s day2
+  360  ls -l
+  361  chmod g-x day2
+  362  ls-l
+  363  ls -l
+  364  chmod u-x day2
+  365  ls -l
+  366  chmod 2755 day2
+  367  ls -l
+  368  chmod -s day2
+  369  ls -l
+  370  chmod ug-x day2
+  371  ls -l
+  372  chmod o-x day2
+  373  chmod 1777 day2
+  374  ls -l
+  375  chmod ugo-wx day2
+  376  ls -l
+  377  chmod u+w day2
+  378  chmod -t day2
+  379  ls -l
+  380  getfacl day1
+  381  setfacl -m u:raju:rwx day2
+  382  getfacl day2
+  383  ls -l
+  384  chmod g-wx day2
+  385  ls -l
+  386  setfacl -m u:raju:rw day2
+  387  su raju
+  388  getfacl ady1
+  389  setfacl -m g:india:rw ady1
+  390  getfacl ady1
+  391  setfacl -m u
+  392  setfacl -m u:raju:rwx g:india:rw ady1
+  393  setfacl -m u:raju:rw ady1
+  394  gatfacl day1
+  395  getfacl day1
+  396  getfacl ady1
+  397  setfacl -b ady1
+  398  getfacl ady1
+  399  setfacl -m u:raju:rwx ady1
+  400  getfacl ady1
+  401  setfacl -x u:raju ady1
+  402  getfacl ady1
+  403  exit
+  404  fdisk -l
+  405  fdisk /dev/sdf
+  406  ls
+  407  fdisk /dev/day1
+  408  lsblk
+  409  fdisk /dev/sdb
+  410  lsblk
+  411  df -Th
+  412  mkfs.ext4 /dev/sdb1
+  413  ls /dev
+  414  mksf.ext4 /dev/sdb1
+  415  mkdir  /app
+  416  mount /dev/sdb1/application
+  417  mount /dev/sdb1/app
+  418  df -Th
+  419  ls -l
+  420  chmod u+x day1
+  421  ls -l
+  422  chmod u-x day1
+  423  ls -l
+  424  chmod g+wx day1
+  425  ls -l
+  426  chmod g-wx day1
+  427  ls -l
+  428  chmod o+w day1
+  429  ls -l
+  430  chmod o-x day1
+  431  chmod 766 day1
+  432  ls -l
+  433  chmod u-x day1
+  434  chmod g-w day1
+  435  chmod o-w day1
+  436  ls -l
+  437  chmod -T ady1
+  438  chmod -t ady1
+  439  ls -l
+  440  chown ramu:india day1
+  441  chown ramu ady1
+  442  adduser ramu
+  443  chown ramu ady1
+  444  ls -l
+  445  chown raju:india day1
+  446  ls -l
+  447  chown :india ady1
+  448  ls -l
+  449  chown gnanesh /guru
+  450  chown gnanesh guru/
+  451  ls -l
+  452  chgrp america ady1
+  453  ls -l
+  454  chgrp india day2 ady1
+  455  ls -l
+  456  chgrp america ady1
+  457  ls -l
+  458  chgrp india guru/
+  459  ls -l
+  460  chgrp america day2
+  461  ls -l
+  462  chgrp -v india day1 
+  463  chgrp -v india ady1
+  464  ls -l
+  465  umask 1000
+  466  touch day3
+  467  ls -l
+  468  rm day3
+  469  ls -l
+  470  chmod g
+  471  chmod u+s day1
+  472  ls -l
+  473  chmod u-s day1
+  474  ls -l
+  475  chmod g+s day1
+  476  ls -l
+  477  chmod g-s day1
+  478  ls -l
+  479  chmod +t personal
+  480  ls -l
+  481  chmod -t personal
+  482  ls -l
+  483  chmod 1777 day1
+  484  ls -l
+  485  chmod u-x day1
+  486  chmod g-wx day1
+  487  chmod o-w day1
+  488  ls -l
+  489  chmod -t day1
+  490  ls -l
+  491  chmod o-x day1
+  492  ls -l
+  493  getfacl day1
+  494  setfacl u:rw raju
+  495  setfacl -m u:raju:rw 9.1M  day1
+  496  setfacl -m u:ramu:rw day1
+  497  getfacl day1
+  498  setfacl -x u:ramu day1
+  499  getfacl day1
+  500  setfacl -m g:america:r day1
+  501  getfacl day1
+  502  setfacl -m u:ramu:rwx day1
+  503  getfacl day1
+  504  setfacl -m o:rw day1
+  505  getfacl day1
+  506  setfacl -b day1
+  507  getfacl day1
+  508  setfacl -x o:w day1
+  509  setfacl -m u:ramu:rw day1
+  510  getfacl day1
+  511  setfacl -x u:ramu day1
+  512  getfacl day1
+  513  lsblk
+  514  df -h
+  515  fdisk -l
+  516  du -h
+  517  df -h
+  518  du -sh
+  519  blkid
+  520  mount /dev/sdb1/mnt
+  521  mkfs.ext4 /dev/sdb1
+  522  fsck /dev/sdb1
+  523  df -h
+  524  du -sh
+  525  parted /dev/sdb1
+  526  df -Th
+  527  mkdir /mnt/data
+  528  ls -l
+  529  ls
+  530  cat data
+  531  df -h
+  532  vi /etc/sdb1
+  533  ip a
+  534  isblk
+  535  lsblk
+  536  fdisk -l
+  537  df -h
+  538  du -sh
+  539  blkid
+  540  sudo mount/dev/sdb1/mnt
+  541  sudo onmount/mnt
+  542  fsck
+  543  df -Th
+  544  sudo mkdir /mnt/data
+  545  sudo mkdir/mnt/data
+  546  df -h
+  547  du -sh
+  548  mount -a
+  549  mount -va
+  550  df -h
+  551  fstab
+  552  vi /etc/fstab
+  553  unmount /app
+  554  unmount /application
+  555  df -h
+  556  fdisk /dev/sdf
+  557  lsblk
+  558  rmdir /application
+  559  cat /etc/fstab
+  560  pvs
+  561  sudo pvcreate /dev/sda
+  562  sudo pvcreate /dev/sda2
+  563  sudo pvs
+  564  sudo vgcreate myvg /dev/sda2
+  565  clear
+  566  pwd
+  567  ls
+  568  ls -l
+  569  cd practice1
+  570  ls
+  571  vim day1
+  572  cat day1
+  573  cat >>day1
+  574  cat day1
+  575  cat >day1
+  576  cat ady1
+  577  cat day1
+  578  top 
+  579  cd -
+  580  ls -a
+  581  ls -la
+  582  ls -lrth
+  583  ls -lr
+  584  mkdir raju
+  585  rmdir raju
+  586  rm day2
+  587  mv ady1 day2
+  588  cat day2
+  589  cp day1 ady1
+  590  cat ady1
+  591  cat day1
+  592  head day1
+  593  head -5 day1
+  594  tail day1
+  595  tail -5 day1
+  596  less day1
+  597  more ady1
+  598  ls day1
+  599  ls practice1
+  600  ls guru
+  601  wc -l day1
+  602  head -5 day1 |tail -5 ady1
+  603  head -5 day1 |tail -5 
+  604  nano day1
+  605  vim day1
+  606  cat /etc/passwd
+  607  cat /etc/group
+  608  useradd satya
+  609  id satya
+  610  chmod india satya
+  611  useradd -u 1234 -d/home/magic -g 1000 -c"this is wonderful"-s /bin/dash
+  612  useradd -u 1234 -d/home/magic -g 1000 -c"this is wonderful"-s /bin/bash
+  613  usermod -s /bin/bash Gnanesh
+  614  usermod -s satya
+  615  usermod -s /bin/bash satya
+  616  usermod -S /bin/bash satya
+  617  userdel satya
+  618  groupadd rome
+  619  cat /etc/group
+  620  groupdel rome
+  621  cat /etc/group
+  622  usermod -g india ram
+  623  useradd ram
+  624  usermod -g india gnanesh
+  625  id gnanesh
+  626  usermod -G america gnanesh
+  627  id gnanesh
+  628  usermod -aG india guru
+  629  id guru
+  630  cat /etc/group |india
+  631  cat /etc/group |grep india
+  632  find day1
+  633  find guru
+  634  passwd -S gnanesh
+  635  passwd -l gnanesh
+  636  passwd -u gnanesh
+  637  change -l ram
+  638  change -l gnanesh 
+  639  chage -l gnanesh
+  640  chage -M 120 gnanesh
+  641  chage -l gnanesh
+  642  chage -m 4 gnanesh
+  643  chage -l gnanesh
+  644  chage -W 12 gnanesh
+  645  chage -l gnanesh
+  646  chage -E 12nov2026 gnanesh
+  647  chage -l gnanesh
+  648  chage -i 12 gnanesh
+  649  chage -I 10dec2026 gnanesh
+  650  chage -I 12 gnanesh
+  651  chage -l gnanesh
+  652  chage -aG 1007 sam
+  653  chage -aG 1007 ram
+  654  chage -aG 1007 gnanesh
+  655  whoami
+  656  who
+  657  w
+  658  id
+  659  groups
+  660  finger gnanesh
+  661  passwd
+  662  chown gnanesh day1
+  663  ls -l
+  664  chgrp america day1
+  665  ls -l
+  666  cat /etc/gshadow
+  667  visudo
+  668  grep gnanesh/etc/passwd
+  669  grep gnanesh /etc/passwd
+  670  grep ramu /etc/passwd
+  671  grep india /etc/group
+  672  ls -l
+  673  chmod u+x gnanesh
+  674  chmod u+x day1
+  675  ls -l
+  676  chmod u-x day1
+  677  chmod g+w day1
+  678  ls -l
+  679  chmod g-w day1
+  680  ls -l
+  681  chmod o-w day1
+  682  ls -l
+  683  chmod +t day1
+  684  ls -l
+  685  chmod -t day1
+  686  ls -l
+  687  chmod 755 day1
+  688  ls -l
+  689  chmod -b day1
+  690  chmod u-wx day1
+  691  chmod g-x day1
+  692  ls -l
+  693  chmod o-x day1
+  694  ls -l
+  695  chmod u+w day1
+  696  chmod ug+w day1
+  697  ls -l
+  698  chmod ug-w day1
+  699  ls -l
+  700  chmod u+r day1
+  701  ls -l
+  702  chmod u+r day1
+  703  ls -l
+  704  ls -ld
+  705  ls -l day1
+  706  chown ramu day1
+  707  ls -l
+  708  chown :america day2
+  709  ls -l
+  710  chown :india day2
+  711  ls -l
+  712  chown ramu guru/
+  713  ls -l
+  714  chown gnanesh guru/
+  715  chgrp india day1
+  716  ls -l
+  717  chgrp america guru/
+  718  ls -l
+  719  chmod u+s day1
+  720  ls -l
+  721  chmod u-s day1
+  722  ls -l
+  723  chmod g+s day1
+  724  ls -l
+  725  chmod g-s day1
+  726  umask 1000
+  727  touch day3
+  728  ls -l
+  729  chmod ugo-w day3
+  730  ls -l
+  731  chmod u+g day3
+  732  ls -l
+  733  getfacl day1
+  734  setfacl -m u:ramu:rw day1
+  735  ls -l
+  736  getfacl day1
+  737  setfacl -m g:america:w day1
+  738  getfacl day1
+  739  setfacl -b day1
+  740  getfacl day1
+  741  setfacl -m u:gnanesh:rwx day1 
+  742  getfacl day1
+  743  setfacl -x u:gnanesh day1
+  744  getfacl day1
+  745  lsblk
+  746  du -sh
+  747  df -h
+  748  fdisk -l
+  749  df -Th
+  750  ls /dev
+  751  blkid
+  752  df -h
+  753  du -sh
+  754  fsck /dev/sdb1
+  755  mount -vva
+  756  mount -va
+  757  vi /etc/fstab
+  758  df -Th
+  759  cat /etc/fstab
+  760  fdisk /dev/sdf
+  761  lsblk
+  762  pvs
+  763  lvs
+  764  vgs
+  765  history
+  766  init 0
+  767  yum install nfs*
+  768  systemctl status nfs -server
+  769  nfs -idmapd
+  770  cd -
+  771  systemctl status nfs -server
+  772  nfs -idmapd
+  773  nfs -mount
+  774  ls
+  775  cd practice1
+  776  systemctl status nfs -server
+  777  nfs -idmapd
+  778  nfs -mount
+  779  vpcbind
+  780  sudo yum nfs status
+  781  sudo yum insatll nfs*
+  782  yum install dnf
+  783  yum insatll nfs*
+  784  sudo yum install nfs*
+  785  sudo systemctl status nfs -server
+  786  sudo systemctl status nfs-server
+  787  nfs -mountd
+  788  nfs-mountd
+  789  vpcbind
+  790  sudo systemctl status firwalld -off
+  791  sudo systemctl status firwalld-off
+  792  sudo systemctl status firewalld-off
+  793  sudo systemctl status firewalld -off
+  794  sudo systemctl status firewalld - off
+  795  vi /etc/exports
+  796  cat > exports
+  797  exportfs -a
+  798  showmount -e
+  799  chmod 777 /ext4
+  800  chmod 777 /export
+  801  chmod 777 /exports
+  802  systemctl status nfs-server
+  803  systemctl status nfs-idmapd
+  804  systemctl status rpcbind
+  805  init 0
+  806  lsblk
+  807  sudo umount /dev/sdb1
+  808  df -th sdb1
+  809  lsblk
+  810  fdisk /dev/sdb
+  811  lsblk
+  812  systemctl start httpd
+  813  systemctl enable httpd
+  814  lsblk
+  815  pvcreate /dev/sdb
+  816  vgcreate webvg /dev/sdb
+  817  lvcreate -l +100%FREE -n weblv webvg
+  818  lvs
+  819  mkdir /web
+  820  mkfs.ext4 /dev/webvg/weblv
+  821  mount /dev/webvg/weblv /web
+  822  df -h
+  823  cd /web
+  824  vi index.html
+  825  vi /etc/httpd/conf/httpd.conf
+  826  systemctl reload httpd
+  827  systemctl status firewalld
+  828  systemctl start firewalld
+  829  systemctl status firewalld
+  830  systemctl enable firewalld
+  831  firewalld-cmd --permanent --add-port=80/tcp
+  832  firewall-cmd --permanent --add-port=80/tcp
+  833  ip -a
+  834  ip a
+  835  cat /web/index.html
+  836  ip a
+  837  systemctl reload httpd
+  838  ls
+  839  ls index.html
+  840  ip addr
+  841  sudo systemctl status httpd
+  842  sudo firewall-cmd --list-all
+  843  sudo firewall-cmd --permanent --add-service=http
+  844  sudo firewall-cmd --reload
+  845  sudo firewall-cmd --list-all
+  846  hostname -I
+  847  curl http://localhost
+  848  ls -l /var/www/html
+  849  pwd
+  850  ls -l
+  851  sudo cp /web/index.html /var/www/html/
+  852  ls -l /var/www/html
+  853  ls -l
+  854  curl http://localhost
+  855  yum install httpd
+  856  systemctl start httpd
+  857  systemctl enable httpd
+  858  lsblk
+  859  pv create /dev/sdb
+  860  pvcreate /dev/sdb
+  861  fstab
+  862  man fstab
+  863  fdisk
+  864  pvcreate /dev/sdc
+  865  fdisk
+  866  fdisk -l
+  867  fsck
+  868  fstab
+  869  vi /etc/fstab
+  870  fdisk /dev/sdf
+  871  lsblk
+  872  su
+  873  sudo -i
+  874  curl http://localhost
+  875  sudo ss -tulnp | grep :80
+  876  getenforce
+  877  sudo setenforce 0
+  878  getenforce
+  879  vi index.html
+  880  mkdir images
+  881  ls
+  882  vi index.html
+  883  su
+  884  cd /web
+  885  ls -l
+  886  pwd
+  887  ls -l
+  888  find / -name "index.html" 2>/dev/null
+  889  ls -l /var/www/html
+  890  cat /var/www/html/index.html | head -10
+  891  vi html
+  892  cd /var/www/html
+  893  pwd
+  894  ls -l
+  895  vi /var/www/html/index.html
+  896  head -10 /var/www/html/index.html
+  897  ls -l /var/www/html
+  898  sudo systemctl restart httpd
+  899  sudo systemctl status httpd
+  900  pwd
+  901  ls -l
+  902  sudo rm -f index.html style.css script.js
+  903  ls -l
+  904  vi index.html
+  905  vi style.css
+  906  vi script.js
+  907  ls -l
+  908  <link rel="stylesheet" href="style.css">
+  909  ls -la
+  910  nano index.html
+  911  systemctl restart httpd
+  912  systemctl status httpd
+  913  ls -la
+  914  mkdir images
+  915  ls -la
+  916  cd /var/www/html/images
+  917  wget -O resort.jpg "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200"
+  918  wget -O room.jpg "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=1200"
+  919  wget -O pool.jpg "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1200"
+  920  wget -O restaurant.jpg "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200"
+  921  wget -O garden.jpg "https://images.unsplash.com/photo-1601918774946-25832a4be0d6?w=1200"
+  922  wget -O lobby.jpg "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=1200"
+  923  ls -lh
+  924  cd /var/www/html
+  925  chmod -R 755 images
+  926  nano index.html
+  927  vi index.html
+  928  vi style.css
+  929  vi script.js
+  930  systemctl restart httpd
+  931  systemctl status httpd
+  932  pwd
+  933  cd /var/www/html/images
+  934  pwd
+  935  wget -O deluxe-room.jpg "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=1200"
+  936  wget -O luxury-features.jpg "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200"
+  937  wget -O vip-suite.jpg "https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1200"
+  938  ls -lh
+  939  cd /var/www/html
+  940  vi index.html
+  941  vi style.css
+  942  vi index.html
+  943  ls -lh /var/www/html/images
+  944  systemctl restart httpd
+  945  systemctl status httpd
+  946  cd /var/www/html
+  947  vi style.css
+  948  systemctl restart httpd
+  949  vi style.css
+  950  systemctl restart httpd
+  951  vi style.css
+  952  systemctl restart httpd
+  953  cd /var/www/html
+  954  ls -la
+  955  sudo yum install git -y
+  956  git config --global user.name "gnaneshambati"
+  957  git config --global user.email "gnaneshambati7@gmail.com"
+  958  git config --list
+  959  git init
+  960  git status
+  961  vi .gitignore
+  962  git status
+  963  git add .
+  964  git status
+  965  git commit -m "Initial commit - Alpha Grand Beach Resort website deployed on Linux"
+  966  git remote add origin https://github.com/Gnaneshambati1/Alpha-Grand-Beach-Resort.git
+  967  git remote -v
+  968  git branch -M main
+  969  git push -u origin main
+  970  sudo yum install gh
+  971  sudo apt install gh
+  972  sudo yum install github
+  973  gh auth login
+  974  git push -u origin main
+  975  git config --global credential.helper store
+  976  git remote -v
+  977  init 0
+  978  pwd
+  979  ls -la
+  980  ls -l
+  981  cd index.html
+  982  cd html
+  983  cd /web
+  984  pwd
+  985  ls -l
+  986  ls -la
+  987  cd html
+  988  cd index.html
+  989  system restart httpd
+  990  systemctl restart httpd
+  991  ip addr
+  992  pwd
+  993  cd /web
+  994  ls -l
+  995  systemctl restart httpd
+  996  systemctl status httpd
+  997  pvcreate /dev/sdc
+  998  pvs
+  999  lsblk
+ 1000  fdisk -l
+ 1001  showmount -e 192.168.0.8
+ 1002  mount -t nfs 192.168.0.8:/nfs_share /mnt/nfs_share
+ 1003  cat /etc/exports
+ 1004  vi /etc/exports
+ 1005  exportfs -rav
+ 1006  exportfs -v
+ 1007  systemctl restart nfs-server
+ 1008  showmount -e localhost
+ 1009  mount -t nfs 192.168.0.8:/nfs_share /mnt/nfs_share
+ 1010  exportfs -v
+ 1011  mkdir -p /mnt/nfs_share
+ 1012  mount -t nfs localhost:/nfs_share /mnt/nfs_share
+ 1013  cat /etc/exports
+ 1014  exportfs -v
+ 1015  showmount -e localhost
+ 1016  systemctl status nfs-server
+ 1017  df -h
+ 1018  mount | grep nfs_share
+ 1019  ls -ld /nfs_share
+ 1020  /nfs_share 192.168.0.0/24(rw,sync,no_root_squash)
+ 1021  exportfs -ra
+ 1022  systemctl restart nfs-server
+ 1023  showmount -e localhost
+ 1024  cat /etc/exports
+ 1025  exportfs -v
+ 1026  showmount -e localhost
+ 1027  systemctl status nfs-server
+ 1028  df -h
+ 1029  yum install -y nfs-utils
+ 1030  systemctl enable nfs-server
+ 1031  systemctl start nfs-server
+ 1032  systemctl status nfs-server
+ 1033  chmod -R 777 /nfs_share
+ 1034  ls -ld /nfs_share
+ 1035  vi /etc/exports
+ 1036  exportfs -rav
+ 1037  exportfs -v
+ 1038  systemctl restart nfs-server
+ 1039  showmount -e localhost
+ 1040  mkdir -p /mnt/nfs_share
+ 1041  mount -t nfs localhost:/nfs_share /mnt/nfs_share
+ 1042  df -h
+ 1043  /mnt/nfs_share
+ 1044  vi /etc/fstab
+ 1045  mount -a
+ 1046  systemctl daemon-reload
+ 1047  cd /nfs_share
+ 1048  touch software1.txt
+ 1049  touch software2.txt
+ 1050  touch software3.txt
+ 1051  echo "Linux Project" > software1.txt
+ 1052  echo "NFS Repository" > software2.txt
+ 1053  echo "DevOps Project" > software3.txt
+ 1054  cd /mnt/nfs_share
+ 1055  ls
+ 1056  cat software1.txt
+ 1057  echo "Created from Client" > clientfile.txt
+ 1058  ls /nfs_share
+ 1059  df -h
+ 1060  mount
+ 1061  exportfs -v
+ 1062  showmount -e localhost
+ 1063  cat /mnt/nfs_share/software1.txt
+ 1064  cat /etc/exports
+ 1065  exportfs -v
+ 1066  showmount -e localhost
+ 1067  systemctl status nfs-server
+ 1068  firewall-cmd --state
+ 1069  cd /nfs_share
+ 1070  mkdir Applications
+ 1071  mkdir Scripts
+ 1072  mkdir Packages
+ 1073  mkdir Backups
+ 1074  mkdir Logs
+ 1075  tree /nfs_share
+ 1076  touch /nfs_share/Applications/apache.tar.gz
+ 1077  touch /nfs_share/Applications/nginx.tar.gz
+ 1078  touch /nfs_share/Applications/mysql.tar.gz
+ 1079  touch /nfs_share/Packages/httpd.rpm
+ 1080  touch /nfs_share/Packages/git.rpm
+ 1081  touch /nfs_share/Packages/docker.rpm
+ 1082  touch /nfs_share/Scripts/deploy.sh
+ 1083  touch /nfs_share/Scripts/backup.sh
+ 1084  touch /nfs_share/Scripts/monitor.sh
+ 1085  echo "Repository Created Successfully" > /nfs_share/Logs/repository.log
+ 1086  cd /mnt/nfs_share
+ 1087  ls
+ 1088  ls Applications
+ 1089  cat Logs/repository.log
+ 1090  echo "Installed Apache" > Packages/install.log
+ 1091  cat /nfs_share/Packages/install.log
+ 1092  cat Packages/install.log
+ 1093  echo "Docker Installed" >> Packages/install.log
+ 1094  vi Scripts/test.sh
+ 1095  chmod +x Scripts/test.sh
+ 1096  ./Scripts/test.sh
+ 1097  cat /etc/fstab
+ 1098  umount /mnt/nfs_share
+ 1099  mount -a
+ 1100  df -h
+ 1101  exportfs -v
+ 1102  showmount -e localhost
+ 1103  mount | grep nfs
+ 1104  tree /nfs_share
+ 1105  mkdir ~/Centralized-Software-Repository-NFS
+ 1106  cd ~/Centralized-Software-Repository-NFS
+ 1107  mkdir screenshots
+ 1108  touch README.md
+ 1109  touch project-commands.txt
+ 1110  touch architecture.txt
+ 1111  history > project-commands.txt
